@@ -1,0 +1,55 @@
+layer,item_id,clip_id,sample_id,result,issue_id,evidence,reviewer,reviewed_at,version
+A,A1,g01-c1,,pass,,reports/after/summary.json: 0 issues for item,Nguyen Hong Son,2026-12-08,68483fe04394
+A,A2,g01-c1,,pass,,reports/after/summary.json: 0 issues for item,Nguyen Hong Son,2026-12-08,68483fe04394
+A,A3,g01-c1,,pass,,reports/after/summary.json: 0 issues for item,Nguyen Hong Son,2026-12-08,68483fe04394
+A,A4,g01-c1,,pass,,reports/after/summary.json: 0 issues for item,Nguyen Hong Son,2026-12-08,68483fe04394
+A,A5,g01-c1,,pass,,reports/after/summary.json: 0 issues for item,Nguyen Hong Son,2026-12-08,68483fe04394
+A,A6,g01-c1,,fail,BAD_GROUP-2557fb768f,reports/after/issues.csv: BAD_GROUP (group_id=0),Nguyen Hong Son,2026-12-08,68483fe04394
+A,A7,g01-c1,,pass,,reports/after/summary.json: 0 issues for item,Nguyen Hong Son,2026-12-08,68483fe04394
+A,A8,g01-c1,,pass,,reports/after/summary.json: 0 issues for item,Nguyen Hong Son,2026-12-08,68483fe04394
+B,B1,g01-c1,,pass,,reports/after/summary.json: 0 issues for item,Nguyen Hong Son,2026-12-08,68483fe04394
+B,B2,g01-c1,,pass,EVENT_DURATION-af1e991e14,events.csv eyes_closed 468..479 partial_event pending,Nguyen Hong Son,2026-12-08,68483fe04394
+B,B3,g01-c1,,pass,,reports/after/summary.json: 0 issues for item,Nguyen Hong Son,2026-12-08,68483fe04394
+B,B4,g01-c1,,pass,,reports/after/summary.json: 0 issues for item,Nguyen Hong Son,2026-12-08,68483fe04394
+B,B5,g01-c1,,pass,,reports/after/summary.json: 0 issues for item,Nguyen Hong Son,2026-12-08,68483fe04394
+B,B6,g01-c1,,pass,,reports/after/summary.json: 0 issues for item,Nguyen Hong Son,2026-12-08,68483fe04394
+B,B7,g01-c1,,pass,,reports/after/summary.json: 0 issues for item,Nguyen Hong Son,2026-12-08,68483fe04394
+A,A6,g01-c1r,,fail,BAD_GROUP-77b83def2d,reports/after/issues.csv: BAD_GROUP (group_id=0),Nguyen Hong Son,2026-12-08,68483fe04394
+A,A7,g01-c1r,,pass,,reports/after/summary.json: 0 issues for item,Nguyen Hong Son,2026-12-08,68483fe04394
+A,A8,g01-c1r,,pass,,reports/after/summary.json: 0 issues for item,Nguyen Hong Son,2026-12-08,68483fe04394
+A,A1,g01-c2,,pass,,reports/after/summary.json: 0 issues for item,Nguyen Hong Son,2026-12-08,68483fe04394
+A,A2,g01-c2,,pass,,reports/after/summary.json: 0 issues for item,Nguyen Hong Son,2026-12-08,68483fe04394
+A,A3,g01-c2,,pass,,reports/after/summary.json: 0 issues for item,Nguyen Hong Son,2026-12-08,68483fe04394
+A,A4,g01-c2,,pass,,reports/after/summary.json: 0 issues for item,Nguyen Hong Son,2026-12-08,68483fe04394
+A,A5,g01-c2,,pass,,reports/after/summary.json: 0 issues for item,Nguyen Hong Son,2026-12-08,68483fe04394
+A,A6,g01-c2,,fail,BAD_GROUP-2ea820fea3,reports/after/issues.csv: BAD_GROUP (group_id=0),Nguyen Hong Son,2026-12-08,68483fe04394
+A,A7,g01-c2,,pass,,reports/after/summary.json: 0 issues for item,Nguyen Hong Son,2026-12-08,68483fe04394
+A,A8,g01-c2,,pass,,reports/after/summary.json: 0 issues for item,Nguyen Hong Son,2026-12-08,68483fe04394
+B,B1,g01-c2,,pass,,reports/after/summary.json: 0 issues for item,Nguyen Hong Son,2026-12-08,68483fe04394
+B,B2,g01-c2,,fail,EVENT_DURATION-356c578ac4,events.csv phone 267..295 (29 frames < 30),Nguyen Hong Son,2026-12-08,68483fe04394
+B,B3,g01-c2,,pass,,reports/after/summary.json: 0 issues for item,Nguyen Hong Son,2026-12-08,68483fe04394
+B,B4,g01-c2,,pass,,reports/after/summary.json: 0 issues for item,Nguyen Hong Son,2026-12-08,68483fe04394
+B,B5,g01-c2,,pass,,reports/after/summary.json: 0 issues for item,Nguyen Hong Son,2026-12-08,68483fe04394
+B,B6,g01-c2,,pass,,reports/after/summary.json: 0 issues for item,Nguyen Hong Son,2026-12-08,68483fe04394
+B,B7,g01-c2,,pass,,reports/after/summary.json: 0 issues for item,Nguyen Hong Son,2026-12-08,68483fe04394
+A,A6,g01-c2r,,fail,BAD_GROUP-03f1aa999b,reports/after/issues.csv: BAD_GROUP (group_id=0),Nguyen Hong Son,2026-12-08,68483fe04394
+A,A7,g01-c2r,,pass,,reports/after/summary.json: 0 issues for item,Nguyen Hong Son,2026-12-08,68483fe04394
+A,A8,g01-c2r,,pass,,reports/after/summary.json: 0 issues for item,Nguyen Hong Son,2026-12-08,68483fe04394
+A,A1,g01-c3,,pass,,reports/after/summary.json: 0 issues for item,Nguyen Hong Son,2026-12-08,68483fe04394
+A,A2,g01-c3,,pass,,reports/after/summary.json: 0 issues for item,Nguyen Hong Son,2026-12-08,68483fe04394
+A,A3,g01-c3,,pass,,reports/after/summary.json: 0 issues for item,Nguyen Hong Son,2026-12-08,68483fe04394
+A,A4,g01-c3,,pass,,reports/after/summary.json: 0 issues for item,Nguyen Hong Son,2026-12-08,68483fe04394
+A,A5,g01-c3,,pass,,reports/after/summary.json: 0 issues for item,Nguyen Hong Son,2026-12-08,68483fe04394
+A,A6,g01-c3,,fail,BAD_GROUP-74f2862b7a,reports/after/issues.csv: BAD_GROUP (group_id=0),Nguyen Hong Son,2026-12-08,68483fe04394
+A,A7,g01-c3,,pass,,reports/after/summary.json: 0 issues for item,Nguyen Hong Son,2026-12-08,68483fe04394
+A,A8,g01-c3,,pass,,reports/after/summary.json: 0 issues for item,Nguyen Hong Son,2026-12-08,68483fe04394
+B,B1,g01-c3,,pass,,reports/after/summary.json: 0 issues for item,Nguyen Hong Son,2026-12-08,68483fe04394
+B,B2,g01-c3,,fail,EVENT_STATE_CONFLICT-eda1d46204,states.csv 282..311 mouth=yawn but yawn_event=false,Nguyen Hong Son,2026-12-08,68483fe04394
+B,B3,g01-c3,,pass,,reports/after/summary.json: 0 issues for item,Nguyen Hong Son,2026-12-08,68483fe04394
+B,B4,g01-c3,,pass,,reports/after/summary.json: 0 issues for item,Nguyen Hong Son,2026-12-08,68483fe04394
+B,B5,g01-c3,,pass,,reports/after/summary.json: 0 issues for item,Nguyen Hong Son,2026-12-08,68483fe04394
+B,B6,g01-c3,,pass,,reports/after/summary.json: 0 issues for item,Nguyen Hong Son,2026-12-08,68483fe04394
+B,B7,g01-c3,,pass,,reports/after/summary.json: 0 issues for item,Nguyen Hong Son,2026-12-08,68483fe04394
+A,A6,g01-c3r,,fail,BAD_GROUP-51b7fc0c1d,reports/after/issues.csv: BAD_GROUP (group_id=0),Nguyen Hong Son,2026-12-08,68483fe04394
+A,A7,g01-c3r,,pass,,reports/after/summary.json: 0 issues for item,Nguyen Hong Son,2026-12-08,68483fe04394
+A,A8,g01-c3r,,pass,,reports/after/summary.json: 0 issues for item,Nguyen Hong Son,2026-12-08,68483fe04394

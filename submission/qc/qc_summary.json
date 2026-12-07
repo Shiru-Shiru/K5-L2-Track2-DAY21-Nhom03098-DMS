@@ -1,0 +1,48 @@
+{
+  "before": {
+    "decision": "Hold",
+    "reasons": [
+      "critical issue not yet adjudicated"
+    ],
+    "rates": {
+      "A_state_frames": {
+        "n": 1440,
+        "confirmed_errors": 30,
+        "rate": 0.020833333333333332
+      },
+      "A_landmark_points": {
+        "n": 600,
+        "confirmed_errors": 600,
+        "rate": 1.0
+      },
+      "B_events": {
+        "n": 4,
+        "confirmed_errors": 2,
+        "rate": 0.5
+      }
+    }
+  },
+  "after": {
+    "decision": "Hold",
+    "reasons": [
+      "critical issue not yet adjudicated"
+    ],
+    "rates": {
+      "A_state_frames": {
+        "n": 1440,
+        "confirmed_errors": 30,
+        "rate": 0.020833333333333332
+      },
+      "A_landmark_points": {
+        "n": 600,
+        "confirmed_errors": 600,
+        "rate": 1.0
+      },
+      "B_events": {
+        "n": 4,
+        "confirmed_errors": 2,
+        "rate": 0.5
+      }
+    }
+  }
+}

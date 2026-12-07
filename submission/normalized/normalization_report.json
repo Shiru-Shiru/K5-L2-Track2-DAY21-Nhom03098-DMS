@@ -1,0 +1,200 @@
+{
+  "clips": {
+    "g01-c1": {
+      "frames": 480,
+      "observed": 480,
+      "exports": [
+        "day21-g01-state-g01-c1.zip!annotations.xml"
+      ],
+      "task_id": null,
+      "segments": [
+        [
+          64,
+          0,
+          479
+        ]
+      ],
+      "driver_id": "drv-g01",
+      "modality": "synthetic_rgb",
+      "scenario_tags": "fatigue"
+    },
+    "g01-c2": {
+      "frames": 480,
+      "observed": 472,
+      "exports": [
+        "day21-g01-state-g01-c2.zip!annotations.xml"
+      ],
+      "task_id": null,
+      "segments": [
+        [
+          66,
+          0,
+          479
+        ]
+      ],
+      "driver_id": "drv-g01",
+      "modality": "simulated_gray",
+      "scenario_tags": "distraction"
+    },
+    "g01-c3": {
+      "frames": 480,
+      "observed": 480,
+      "exports": [
+        "day21-g01-state-g01-c3.zip!annotations.xml"
+      ],
+      "task_id": 68,
+      "segments": [
+        [
+          68,
+          0,
+          479
+        ]
+      ],
+      "driver_id": "drv-g01",
+      "modality": "synthetic_rgb",
+      "scenario_tags": "occlusion"
+    }
+  },
+  "image_tasks": [
+    {
+      "source": "day21-g01-landmark-g01-c1.zip!annotations.xml",
+      "task_id": null,
+      "job_id": 65,
+      "segments": [
+        [
+          65,
+          0,
+          3
+        ]
+      ],
+      "images": 4
+    },
+    {
+      "source": "day21-g01-landmark-g01-c2.zip!annotations.xml",
+      "task_id": null,
+      "job_id": 67,
+      "segments": [
+        [
+          67,
+          0,
+          3
+        ]
+      ],
+      "images": 4
+    },
+    {
+      "source": "day21-g01-landmark-g01-c3.zip!annotations.xml",
+      "task_id": null,
+      "job_id": 69,
+      "segments": [
+        [
+          69,
+          0,
+          3
+        ]
+      ],
+      "images": 4
+    }
+  ],
+  "tool": "dms_lab 1.1.0",
+  "guideline_version": "dms-lab-v1.1",
+  "config": "C:\\Users\\ThanhDatpc\\AITHUCCHIEN\\K5-L2-Track2-DAY21-Nhom03098-DMS\\config\\lab.yaml",
+  "schema_sha256": {
+    "taxonomy": "8479d7c145e683ff9c68848854a6c9dd02a03fb5d264261198bdc99b91d89ae4",
+    "skeleton": "30bd53afe26e0d5a561c78eadfc644ae2260d55d114206274db8500d66629d52"
+  },
+  "manifest_dir": "C:\\Users\\ThanhDatpc\\AITHUCCHIEN\\K5-L2-Track2-DAY21-Nhom03098-DMS\\data\\manifests",
+  "manifest_sha256": {
+    "clips.csv": "68483fe04394573ff2a9e460780261712337c4229d5a1d4c944f45c561cafa82",
+    "frame_map.csv": "9bf1d9989b650f73b8573d85ac3f2e560c53bd1db53ad058c8b3dc028b99f89c",
+    "assignments.csv": "50503bd0377d56220438ef11646e93f78289017993b15be49213c9aec74f2c28"
+  },
+  "inputs": [
+    {
+      "source": "day21-g01-landmark-g01-c1.zip!annotations.xml",
+      "sha256": "0208e4e630205debd3b376b1efdcb9950ee91f132a74791c953046587a15a85b",
+      "kind": "images",
+      "task_id": null,
+      "job_id": 65,
+      "task_name": "",
+      "frames": [
+        0,
+        3
+      ]
+    },
+    {
+      "source": "day21-g01-landmark-g01-c2.zip!annotations.xml",
+      "sha256": "a4642ad078cd0216ddb68b6b739a659e381eb74757eb2b72c74a0dc6ba735274",
+      "kind": "images",
+      "task_id": null,
+      "job_id": 67,
+      "task_name": "",
+      "frames": [
+        0,
+        3
+      ]
+    },
+    {
+      "source": "day21-g01-landmark-g01-c3.zip!annotations.xml",
+      "sha256": "1105fda394ef36b1620c954901dc2bac63e56906cd552cd83c598c4d778d08d4",
+      "kind": "images",
+      "task_id": null,
+      "job_id": 69,
+      "task_name": "",
+      "frames": [
+        0,
+        3
+      ]
+    },
+    {
+      "source": "day21-g01-state-g01-c1.zip!annotations.xml",
+      "sha256": "251aec6ad8fc1eca35773e366aa6ea8c78092c63f54429a304f364cbaba6a3e1",
+      "kind": "video",
+      "task_id": null,
+      "job_id": 64,
+      "task_name": "",
+      "frames": [
+        0,
+        479
+      ]
+    },
+    {
+      "source": "day21-g01-state-g01-c2.zip!annotations.xml",
+      "sha256": "64d1af30c5107714af86df7044cb627d3f4f1fbae8756a7885f18671fdbc9cdd",
+      "kind": "video",
+      "task_id": null,
+      "job_id": 66,
+      "task_name": "",
+      "frames": [
+        0,
+        479
+      ]
+    },
+    {
+      "source": "day21-g01-state-g01-c3.zip!annotations.xml",
+      "sha256": "6676c187985b0c237870e3c6d5bd22afc96ef0b8ef2adaa4490f85368ba68f6f",
+      "kind": "video",
+      "task_id": 68,
+      "job_id": null,
+      "task_name": "day21-g01-state-g01-c3",
+      "frames": [
+        0,
+        479
+      ]
+    }
+  ],
+  "counts": {
+    "states": 1440,
+    "events": 4,
+    "unknown": 7,
+    "landmarks": 600,
+    "faces": 0
+  },
+  "issues": [],
+  "blocked": false,
+  "raw_exports_modified": false,
+  "not_exported": {
+    "clips": [],
+    "images": []
+  }
+}
